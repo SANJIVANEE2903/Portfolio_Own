@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-charcoal: #171916;
+  --color-ivory: #F2F0E9;
+  --color-lime: #B8D66A;
+  --color-stone: #A8A69E;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #F2F0E9;
+    color: #171916;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  :focus-visible {
+    outline: 2px solid #B8D66A;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Manga screen-tone halftone texture (subtle editorial print grain) */
+.manga-halftone {
+  background-image: radial-gradient(rgba(23, 25, 22, 0.09) 1px, transparent 1px);
+  background-size: 10px 10px;
+}
+
+.manga-halftone-dark {
+  background-image: radial-gradient(rgba(184, 214, 106, 0.11) 1px, transparent 1px);
+  background-size: 12px 12px;
+}
+
+/* Sharp manga ink-panel offset shadows */
+.panel-ink {
+  box-shadow: 5px 5px 0 0 #171916;
+}
+
+.panel-ink-sm {
+  box-shadow: 3px 3px 0 0 #171916;
+}
+
+.panel-ink-lime {
+  box-shadow: 5px 5px 0 0 #B8D66A;
+}
+
+.panel-ink-lime-sm {
+  box-shadow: 3px 3px 0 0 #B8D66A;
+}
+
+@media print {
+  body {
+    background: #FFFFFF !important;
+    color: #171916 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+}
