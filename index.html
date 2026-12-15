@@ -1,0 +1,2641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#0b0e13" />
+
+  <!-- Primary SEO -->
+  <title>Sanjivanee Todakar — Full-Stack &amp; Applied-AI Developer</title>
+  <meta
+    name="description"
+    content="Portfolio of Sanjivanee Todakar — final-year B.Tech AI &amp; Data Science student (2027) building reliable full-stack, backend, and applied-AI products."
+  />
+  <meta name="author" content="Sanjivanee Todakar" />
+  <meta name="robots" content="index, follow" />
+  <!-- [PLACEHOLDER: Verify your deployed GitHub Pages URL matches your repo or custom domain] -->
+  <link rel="canonical" href="https://sanjivanee2903.github.io/PortFolio/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Sanjivanee Todakar — Full-Stack &amp; Applied-AI Developer" />
+  <meta
+    property="og:description"
+    content="Full-stack developer and applied-AI builder creating reliable, user-focused products. Case studies in forensic audio AI, LLM-powered learning systems, and RAG."
+  />
+  <!-- [PLACEHOLDER: Replace og:image with your deployed preview banner image] -->
+  <meta property="og:url" content="https://sanjivanee2903.github.io/PortFolio/" />
+  <meta property="og:image" content="[PLACEHOLDER: https://your-domain.com/og-preview.png]" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sanjivanee Todakar — Full-Stack &amp; Applied-AI Developer" />
+  <meta
+    name="twitter:description"
+    content="Full-stack developer and applied-AI builder creating reliable, user-focused products."
+  />
+
+  <!-- Original Inline SVG Favicon (Night Forest Crescent + Pine Crest) -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0e13'/%3E%3Ccircle cx='38' cy='22' r='11' fill='%23f1eee4'/%3E%3Ccircle cx='42' cy='20' r='9' fill='%230b0e13'/%3E%3Cpath d='M12 50 L26 24 L40 50 Z' fill='%23121721' stroke='%23b9a0ff' stroke-width='2'/%3E%3Cpath d='M28 50 L40 30 L52 50 Z' fill='%23121721' stroke='%23ff6b3d' stroke-width='2'/%3E%3C/svg%3E"
+  />
+
+  <!-- Google Fonts: Shippori Mincho B1, DM Sans, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&family=JetBrains+Mono:wght@400;500&family=Shippori+Mincho+B1:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- JSON-LD Person Schema -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Sanjivanee Todakar",
+      "url": "https://github.com/SANJIVANEE2903",
+      "email": "mailto:sanjivanee244@gmail.com",
+      "jobTitle": "Full-Stack & Applied-AI Developer",
+      "description": "Full-stack developer and applied-AI builder creating reliable, user-focused products.",
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "DKTE Society's Textile and Engineering Institute"
+      },
+      "knowsAbout": [
+        "Full-Stack Development",
+        "Backend Systems",
+        "Applied AI",
+        "Python",
+        "Java",
+        "React",
+        "FastAPI",
+        "PyTorch",
+        "Retrieval-Augmented Generation"
+      ],
+      "sameAs": [
+        "https://github.com/SANJIVANEE2903",
+        "https://www.linkedin.com/in/sanjivanee-todakar-362823293/"
+      ]
+    }
+  </script>
+
+  <style>
+    /* =========================================================================
+       1. DESIGN TOKENS — NIGHT FOREST PALETTE & TYPOGRAPHY
+       ========================================================================= */
+    :root {
+      --ink: #0b0e13;
+      --ink2: #121721;
+      --ink3: #181f2c;
+      --moon: #f1eee4;
+      --mist: #a4aec0; /* Tuned slightly brighter from #9aa4b5 for crisp WCAG AA across all surfaces */
+      --mist-base: #9aa4b5;
+      --ember: #ff6b3d;
+      --ember-soft: rgba(255, 107, 61, 0.14);
+      --wisteria: #b9a0ff;
+      --wisteria-soft: rgba(185, 160, 255, 0.14);
+      --pine: #2fbf8f;
+      --pine-soft: rgba(47, 191, 143, 0.14);
+
+      --border: rgba(241, 238, 228, 0.1);
+      --border-strong: rgba(241, 238, 228, 0.22);
+
+      --font-display: "Shippori Mincho B1", Georgia, serif;
+      --font-body: "DM Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+      --radius-sm: 6px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --max-w: 1120px;
+      --nav-h: 68px;
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* =========================================================================
+       2. RESET & ACCESSIBILITY BASE
+       ========================================================================= */
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--nav-h) + 24px);
+      background-color: var(--ink);
+      color: var(--moon);
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: var(--font-body);
+      font-size: 1rem;
+      line-height: 1.65;
+      color: var(--moon);
+      background-color: var(--ink);
+      background-image:
+        radial-gradient(ellipse 70% 45% at 80% 0%, rgba(185, 160, 255, 0.06), transparent 70%),
+        radial-gradient(ellipse 60% 40% at 15% 15%, rgba(47, 191, 143, 0.035), transparent 70%);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    img,
+    svg {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 4px;
+    }
+
+    button {
+      font: inherit;
+      color: inherit;
+      cursor: pointer;
+    }
+
+    /* High-visibility keyboard focus indicator */
+    :focus-visible {
+      outline: 2px solid var(--ember);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+
+    /* Skip link for keyboard & screen-reader users */
+    .skip-link {
+      position: fixed;
+      top: -100px;
+      left: 16px;
+      z-index: 200;
+      padding: 10px 16px;
+      background: var(--ember);
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 0.875rem;
+      border-radius: var(--radius-sm);
+      text-decoration: none;
+      transition: top 0.2s ease;
+    }
+
+    .skip-link:focus {
+      top: 14px;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    /* =========================================================================
+       3. SIGNATURE EFFECT: MISSION PROGRESS LINE
+       ========================================================================= */
+    .mission-progress-top {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      z-index: 110;
+      background: rgba(241, 238, 228, 0.06);
+      pointer-events: none;
+    }
+
+    .mission-progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--wisteria), var(--ember));
+      box-shadow: 0 0 12px rgba(255, 107, 61, 0.55);
+      transition: width 80ms linear;
+    }
+
+    /* Desktop vertical waypoint rail */
+    .mission-rail {
+      display: none;
+    }
+
+    @media (min-width: 1280px) {
+      .mission-rail {
+        position: fixed;
+        right: 22px;
+        top: 50%;
+        transform: translateY(-50%);
+        z-index: 50;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 14px;
+        padding: 12px 6px;
+      }
+
+      .mission-rail::before {
+        content: "";
+        position: absolute;
+        top: 16px;
+        bottom: 16px;
+        width: 1px;
+        background: var(--border);
+        z-index: -1;
+      }
+
+      .rail-track {
+        position: absolute;
+        top: 16px;
+        width: 2px;
+        height: 0%;
+        max-height: calc(100% - 32px);
+        background: linear-gradient(180deg, var(--wisteria), var(--ember));
+        z-index: -1;
+      }
+
+      .rail-dot {
+        position: relative;
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: var(--ink2);
+        border: 1.5px solid var(--mist-base);
+        transition: transform 0.2s var(--ease-out), border-color 0.2s, background-color 0.2s;
+      }
+
+      .rail-dot.is-active {
+        background: var(--ember);
+        border-color: var(--ember);
+        transform: scale(1.25);
+        box-shadow: 0 0 10px rgba(255, 107, 61, 0.55);
+      }
+
+      .rail-dot-label {
+        position: absolute;
+        right: 20px;
+        top: 50%;
+        transform: translateY(-50%) translateX(6px);
+        font-family: var(--font-mono);
+        font-size: 0.7rem;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--moon);
+        background: var(--ink2);
+        border: 1px solid var(--border);
+        padding: 3px 8px;
+        border-radius: 4px;
+        white-space: nowrap;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.2s ease, transform 0.2s ease;
+      }
+
+      .rail-dot:hover .rail-dot-label,
+      .rail-dot:focus-visible .rail-dot-label {
+        opacity: 1;
+        transform: translateY(-50%) translateX(0);
+      }
+    }
+
+    /* =========================================================================
+       4. STICKY MINIMAL NAVIGATION
+       ========================================================================= */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      height: var(--nav-h);
+      background: rgba(11, 14, 19, 0.84);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      max-width: var(--max-w);
+      height: 100%;
+      margin: 0 auto;
+      padding: 0 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 1.05rem;
+      letter-spacing: 0.02em;
+      color: var(--moon);
+    }
+
+    .brand-mark {
+      width: 30px;
+      height: 30px;
+      flex-shrink: 0;
+    }
+
+    .nav-links {
+      display: none;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--mist);
+      padding: 6px 2px;
+      position: relative;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 1.5px;
+      background: var(--ember);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.25s var(--ease-out);
+    }
+
+    .nav-links a:hover,
+    .nav-links a[aria-current="true"] {
+      color: var(--moon);
+    }
+
+    .nav-links a[aria-current="true"]::after,
+    .nav-links a:hover::after {
+      transform: scaleX(1);
+    }
+
+    .nav-cta {
+      display: none;
+    }
+
+    .menu-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height: 42px;
+      background: var(--ink2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      color: var(--moon);
+    }
+
+    .mobile-drawer {
+      position: fixed;
+      inset: var(--nav-h) 0 0 0;
+      background: rgba(11, 14, 19, 0.97);
+      backdrop-filter: blur(14px);
+      padding: 28px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      z-index: 99;
+      border-top: 1px solid var(--border);
+    }
+
+    .mobile-drawer[hidden] {
+      display: none;
+    }
+
+    .mobile-drawer a {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      text-decoration: none;
+      padding: 10px 4px;
+      border-bottom: 1px solid var(--border);
+      color: var(--moon);
+    }
+
+    @media (min-width: 768px) {
+      .nav-links {
+        display: flex;
+      }
+
+      .nav-cta {
+        display: inline-flex;
+      }
+
+      .menu-toggle {
+        display: none;
+      }
+    }
+
+    /* =========================================================================
+       5. SHARED LAYOUT, BUTTONS, TAGS & SCROLL FRAMES
+       ========================================================================= */
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    @media (min-width: 768px) {
+      .container {
+        padding: 0 28px;
+      }
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      font-size: 0.9375rem;
+      text-decoration: none;
+      border: 1px solid transparent;
+      transition: transform 0.18s var(--ease-out), background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+      min-height: 44px;
+    }
+
+    .btn-primary {
+      background: var(--ember);
+      color: var(--ink);
+      border-color: var(--ember);
+    }
+
+    .btn-primary:hover {
+      background: #ff8159;
+      border-color: #ff8159;
+      transform: translateY(-1px);
+      box-shadow: 0 8px 24px rgba(255, 107, 61, 0.28);
+    }
+
+    .btn-secondary {
+      background: var(--ink2);
+      color: var(--moon);
+      border-color: var(--border-strong);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--wisteria);
+      background: var(--ink3);
+      transform: translateY(-1px);
+    }
+
+    .btn-sm {
+      padding: 8px 14px;
+      font-size: 0.85rem;
+      min-height: 38px;
+    }
+
+    .mono-label {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--wisteria);
+    }
+
+    /* Katana Slash Section Divider */
+    .katana-divider {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 8px 20px;
+    }
+
+    @media (min-width: 768px) {
+      .katana-divider {
+        padding: 12px 28px;
+      }
+    }
+
+    .katana-divider svg {
+      width: 100%;
+      height: 28px;
+    }
+
+    /* Section framed as a modern "Scroll" */
+    .scroll-section {
+      padding: 56px 0;
+    }
+
+    @media (min-width: 768px) {
+      .scroll-section {
+        padding: 84px 0;
+      }
+    }
+
+    .scroll-frame {
+      position: relative;
+      border-top: 1px solid var(--border-strong);
+      border-bottom: 1px solid var(--border);
+      padding-top: 32px;
+      padding-bottom: 36px;
+    }
+
+    /* Subtle scroll end-cap ornaments */
+    .scroll-frame::before,
+    .scroll-frame::after {
+      content: "";
+      position: absolute;
+      top: -4px;
+      width: 16px;
+      height: 7px;
+      border-radius: 2px;
+      background: var(--ink2);
+      border: 1px solid var(--border-strong);
+    }
+
+    .scroll-frame::before {
+      left: 0;
+      border-color: var(--ember);
+    }
+
+    .scroll-frame::after {
+      right: 0;
+      border-color: var(--wisteria);
+    }
+
+    .section-header {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 36px;
+      max-width: 680px;
+    }
+
+    .section-title {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: clamp(1.85rem, 3.2vw, 2.5rem);
+      font-weight: 700;
+      line-height: 1.2;
+      color: var(--moon);
+    }
+
+    .section-subtitle {
+      margin: 0;
+      color: var(--mist);
+      font-size: 1.02rem;
+    }
+
+    /* Scroll reveal animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.55s var(--ease-out), transform 0.55s var(--ease-out);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* =========================================================================
+       6. HERO SECTION + NIGHT FOREST CANVAS
+       ========================================================================= */
+    .hero {
+      position: relative;
+      min-height: calc(100vh - var(--nav-h));
+      min-height: clamp(580px, 84vh, 840px);
+      display: flex;
+      align-items: center;
+      padding: 56px 0 72px;
+      overflow: hidden;
+    }
+
+    #petals-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .hero-forest-bg {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    .hero-forest-svg {
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100%;
+      min-width: 960px;
+      height: auto;
+      max-height: 75%;
+      opacity: 0.92;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 780px;
+    }
+
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--pine-soft);
+      border: 1px solid rgba(47, 191, 143, 0.35);
+      color: var(--pine);
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      font-weight: 500;
+      margin-bottom: 22px;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--pine);
+      box-shadow: 0 0 0 0 rgba(47, 191, 143, 0.65);
+      animation: pine-pulse 2.4s infinite;
+    }
+
+    @keyframes pine-pulse {
+      0% {
+        box-shadow: 0 0 0 0 rgba(47, 191, 143, 0.6);
+      }
+      70% {
+        box-shadow: 0 0 0 8px rgba(47, 191, 143, 0);
+      }
+      100% {
+        box-shadow: 0 0 0 0 rgba(47, 191, 143, 0);
+      }
+    }
+
+    .hero-name {
+      margin: 0 0 14px;
+      font-family: var(--font-display);
+      font-size: clamp(2.4rem, 5.8vw, 4.15rem);
+      font-weight: 700;
+      line-height: 1.1;
+      letter-spacing: -0.015em;
+      color: var(--moon);
+    }
+
+    .hero-positioning {
+      margin: 0 0 24px;
+      font-size: clamp(1.12rem, 2.2vw, 1.38rem);
+      line-height: 1.5;
+      color: var(--moon);
+      max-width: 660px;
+    }
+
+    .hero-roles {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      list-style: none;
+      margin: 0 0 28px;
+      padding: 0;
+    }
+
+    .hero-roles li {
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      color: var(--mist);
+      background: rgba(18, 23, 33, 0.82);
+      border: 1px solid var(--border-strong);
+      padding: 6px 12px;
+      border-radius: var(--radius-sm);
+    }
+
+    .hero-roles li.is-highlight {
+      color: var(--moon);
+      border-color: rgba(185, 160, 255, 0.45);
+      background: rgba(185, 160, 255, 0.08);
+    }
+
+    .hero-meta {
+      margin: 0 0 32px;
+      font-size: 0.94rem;
+      color: var(--mist);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .resume-notice {
+      margin-top: 14px;
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: var(--wisteria);
+    }
+
+    /* =========================================================================
+       7. MISSIONS (PROJECTS)
+       ========================================================================= */
+    .missions-grid {
+      display: grid;
+      gap: 28px;
+    }
+
+    .mission-card {
+      background: var(--ink2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      transition: border-color 0.25s ease, transform 0.25s var(--ease-out);
+    }
+
+    .mission-card:hover {
+      border-color: rgba(185, 160, 255, 0.38);
+      transform: translateY(-2px);
+    }
+
+    /* Hero Case Study layout (DeepDetect / Sentinel AI) */
+    .mission-card--featured {
+      border-color: rgba(255, 107, 61, 0.3);
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+
+    @media (min-width: 960px) {
+      .mission-card--featured {
+        grid-template-columns: 1.05fr 1.25fr;
+      }
+
+      .missions-secondary {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 28px;
+      }
+    }
+
+    @media (max-width: 959px) {
+      .missions-secondary {
+        display: grid;
+        gap: 28px;
+      }
+    }
+
+    .mission-media {
+      margin: 0;
+      position: relative;
+      background: #0d121a;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 230px;
+    }
+
+    .mission-card--featured .mission-media {
+      min-height: 280px;
+    }
+
+    @media (min-width: 960px) {
+      .mission-card--featured .mission-media {
+        border-bottom: 0;
+        border-right: 1px solid var(--border);
+      }
+    }
+
+    .mission-media-svg {
+      width: 100%;
+      height: 100%;
+      min-height: 220px;
+    }
+
+    .mission-media-caption {
+      padding: 10px 16px;
+      border-top: 1px solid var(--border);
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--mist);
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      background: rgba(11, 14, 19, 0.65);
+    }
+
+    .mission-body {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    @media (min-width: 768px) {
+      .mission-body {
+        padding: 28px 30px;
+      }
+    }
+
+    .mission-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .mission-badge {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--ember-soft);
+      color: var(--ember);
+      border: 1px solid rgba(255, 107, 61, 0.35);
+    }
+
+    .mission-badge--wisteria {
+      background: var(--wisteria-soft);
+      color: var(--wisteria);
+      border-color: rgba(185, 160, 255, 0.35);
+    }
+
+    .mission-title {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: clamp(1.35rem, 2.2vw, 1.75rem);
+      font-weight: 700;
+      line-height: 1.25;
+      color: var(--moon);
+    }
+
+    .mission-summary {
+      margin: 0;
+      color: var(--mist);
+      font-size: 0.96rem;
+    }
+
+    .case-study-list {
+      margin: 0;
+      display: grid;
+      gap: 12px;
+    }
+
+    .case-study-row dt {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--wisteria);
+      margin-bottom: 3px;
+    }
+
+    .case-study-row dd {
+      margin: 0;
+      font-size: 0.93rem;
+      color: var(--moon);
+    }
+
+    .case-study-decisions {
+      margin: 4px 0 0;
+      padding-left: 18px;
+      display: grid;
+      gap: 5px;
+      color: var(--mist);
+    }
+
+    .case-study-decisions li strong {
+      color: var(--moon);
+      font-weight: 500;
+    }
+
+    .stack-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .stack-chip {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      padding: 4px 10px;
+      border-radius: 4px;
+      background: var(--ink);
+      border: 1px solid var(--border);
+      color: var(--mist);
+    }
+
+    .mission-links {
+      margin-top: auto;
+      padding-top: 8px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .placeholder-tag {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--ember);
+      background: var(--ember-soft);
+      border: 1px dashed rgba(255, 107, 61, 0.5);
+      padding: 2px 7px;
+      border-radius: 4px;
+    }
+
+    /* Compact "More builds" row */
+    .more-builds-wrap {
+      margin-top: 36px;
+    }
+
+    .more-builds-heading {
+      margin: 0 0 16px;
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--mist);
+    }
+
+    .more-builds-grid {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: 1fr;
+    }
+
+    @media (min-width: 768px) {
+      .more-builds-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .compact-card {
+      background: var(--ink2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px 22px;
+      display: grid;
+      grid-template-columns: 84px 1fr;
+      gap: 18px;
+      align-items: start;
+      transition: border-color 0.2s ease;
+    }
+
+    .compact-card:hover {
+      border-color: var(--border-strong);
+    }
+
+    .compact-thumb {
+      width: 84px;
+      height: 84px;
+      border-radius: var(--radius-sm);
+      background: #0d121a;
+      border: 1px solid var(--border);
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .compact-card h3 {
+      margin: 0 0 6px;
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      color: var(--moon);
+    }
+
+    .compact-card p {
+      margin: 0 0 12px;
+      font-size: 0.9rem;
+      color: var(--mist);
+    }
+
+    /* =========================================================================
+       8. FORMS (SKILLS — CHIPS ONLY, NO PERCENTAGE BARS)
+       ========================================================================= */
+    .forms-grid {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: 1fr;
+    }
+
+    @media (min-width: 768px) {
+      .forms-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .forms-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .form-group {
+      background: var(--ink2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .form-group h3 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      color: var(--moon);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .form-group-code {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--wisteria);
+    }
+
+    .skill-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .skill-chip {
+      font-size: 0.875rem;
+      padding: 6px 12px;
+      border-radius: var(--radius-sm);
+      background: var(--ink);
+      border: 1px solid var(--border);
+      color: var(--moon);
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .skill-chip:hover {
+      border-color: var(--wisteria);
+      background: rgba(185, 160, 255, 0.08);
+    }
+
+    .strengthening-bar {
+      margin-top: 24px;
+      padding: 18px 22px;
+      background: var(--ink2);
+      border: 1px solid rgba(47, 191, 143, 0.28);
+      border-radius: var(--radius-md);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .strengthening-bar strong {
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--pine);
+    }
+
+    .strengthening-bar span {
+      color: var(--mist);
+      font-size: 0.94rem;
+    }
+
+    /* =========================================================================
+       9. PATH (VERTICAL TIMELINE — EXPERIENCE & EDUCATION)
+       ========================================================================= */
+    .timeline {
+      position: relative;
+      list-style: none;
+      margin: 0;
+      padding: 8px 0 8px 28px;
+      display: grid;
+      gap: 28px;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 7px;
+      top: 12px;
+      bottom: 12px;
+      width: 1.5px;
+      background: linear-gradient(180deg, var(--ember), var(--wisteria), var(--border));
+    }
+
+    .timeline-item {
+      position: relative;
+      background: var(--ink2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px 24px;
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -27px;
+      top: 24px;
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      background: var(--ink);
+      border: 2px solid var(--ember);
+    }
+
+    .timeline-item--edu::before {
+      border-color: var(--pine);
+    }
+
+    .timeline-item--learn::before {
+      border-color: var(--wisteria);
+    }
+
+    .timeline-meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .timeline-kind {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--wisteria);
+    }
+
+    .timeline-date {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--mist);
+    }
+
+    .timeline-title {
+      margin: 0 0 4px;
+      font-family: var(--font-display);
+      font-size: 1.22rem;
+      color: var(--moon);
+    }
+
+    .timeline-org {
+      margin: 0 0 10px;
+      font-size: 0.94rem;
+      color: var(--pine);
+      font-weight: 500;
+    }
+
+    .timeline-desc {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--mist);
+    }
+
+    /* =========================================================================
+       10. ABOUT SECTION + PHOTO PLACEHOLDER
+       ========================================================================= */
+    .about-grid {
+      display: grid;
+      gap: 32px;
+      grid-template-columns: 1fr;
+      align-items: center;
+    }
+
+    @media (min-width: 820px) {
+      .about-grid {
+        grid-template-columns: 1.45fr 0.85fr;
+        gap: 48px;
+      }
+    }
+
+    .about-copy {
+      display: grid;
+      gap: 16px;
+      font-size: 1.03rem;
+      color: var(--moon);
+    }
+
+    .about-copy p {
+      margin: 0;
+    }
+
+    .about-copy .about-muted {
+      color: var(--mist);
+    }
+
+    .portrait-frame {
+      margin: 0;
+      background: var(--ink2);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: 14px;
+      max-width: 340px;
+      width: 100%;
+      justify-self: center;
+    }
+
+    .portrait-inner {
+      aspect-ratio: 4 / 5;
+      border-radius: var(--radius-md);
+      background: #0d121a;
+      border: 1px dashed rgba(185, 160, 255, 0.38);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .portrait-caption {
+      margin-top: 10px;
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      color: var(--mist);
+      text-align: center;
+    }
+
+    /* =========================================================================
+       11. CONTACT SECTION
+       ========================================================================= */
+    .contact-grid {
+      display: grid;
+      gap: 32px;
+      grid-template-columns: 1fr;
+    }
+
+    @media (min-width: 860px) {
+      .contact-grid {
+        grid-template-columns: 1fr 1.1fr;
+        gap: 44px;
+      }
+    }
+
+    .contact-lead {
+      margin: 0 0 22px;
+      font-size: 1.05rem;
+      color: var(--moon);
+    }
+
+    .contact-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 12px;
+    }
+
+    .contact-item {
+      background: var(--ink2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .contact-item-label {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--wisteria);
+      display: block;
+    }
+
+    .contact-item-link {
+      color: var(--moon);
+      font-weight: 500;
+      word-break: break-all;
+    }
+
+    .contact-form {
+      background: var(--ink2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      display: grid;
+      gap: 16px;
+    }
+
+    .field {
+      display: grid;
+      gap: 6px;
+    }
+
+    .field label {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--mist);
+    }
+
+    .field input,
+    .field textarea {
+      width: 100%;
+      padding: 11px 14px;
+      background: var(--ink);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      color: var(--moon);
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      transition: border-color 0.2s ease;
+    }
+
+    .field input:focus,
+    .field textarea:focus {
+      outline: none;
+      border-color: var(--ember);
+    }
+
+    .field textarea {
+      min-height: 112px;
+      resize: vertical;
+    }
+
+    .form-note {
+      margin: 0;
+      font-size: 0.84rem;
+      color: var(--mist);
+    }
+
+    /* =========================================================================
+       12. FOOTER
+       ========================================================================= */
+    .site-footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0 40px;
+      color: var(--mist);
+      font-size: 0.875rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+    }
+
+    /* =========================================================================
+       13. PREFERS-REDUCED-MOTION SUPPORT
+       ========================================================================= */
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .status-dot {
+        animation: none;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+
+      .mission-progress-fill,
+      .btn,
+      .mission-card,
+      .nav-links a::after {
+        transition: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Shared SVG Gradients -->
+  <svg width="0" height="0" class="sr-only" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="slashGrad1" x1="0" y1="0" x2="1120" y2="0" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#ff6b3d" stop-opacity="0" />
+        <stop offset="22%" stop-color="#ff6b3d" stop-opacity="0.85" />
+        <stop offset="52%" stop-color="#f1eee4" stop-opacity="0.55" />
+        <stop offset="85%" stop-color="#b9a0ff" stop-opacity="0.35" />
+        <stop offset="100%" stop-color="#b9a0ff" stop-opacity="0" />
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <!-- Signature Effect: Mission Progress Line -->
+  <div class="mission-progress-top" aria-hidden="true">
+    <div class="mission-progress-fill" id="progress-top"></div>
+  </div>
+
+  <nav class="mission-rail" aria-label="Scroll progress waypoints">
+    <div class="rail-track" id="rail-track" aria-hidden="true"></div>
+    <a class="rail-dot is-active" href="#hero" data-rail="hero" aria-label="Jump to Hero">
+      <span class="rail-dot-label">Intro</span>
+    </a>
+    <a class="rail-dot" href="#missions" data-rail="missions" aria-label="Jump to Missions">
+      <span class="rail-dot-label">Missions</span>
+    </a>
+    <a class="rail-dot" href="#forms" data-rail="forms" aria-label="Jump to Forms">
+      <span class="rail-dot-label">Forms</span>
+    </a>
+    <a class="rail-dot" href="#path" data-rail="path" aria-label="Jump to Path">
+      <span class="rail-dot-label">Path</span>
+    </a>
+    <a class="rail-dot" href="#about" data-rail="about" aria-label="Jump to About">
+      <span class="rail-dot-label">About</span>
+    </a>
+    <a class="rail-dot" href="#contact" data-rail="contact" aria-label="Jump to Contact">
+      <span class="rail-dot-label">Contact</span>
+    </a>
+  </nav>
+
+  <!-- Sticky Minimal Navigation -->
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand" href="#hero" aria-label="Sanjivanee Todakar — Home">
+        <svg class="brand-mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="34" height="34" rx="8" fill="#121721" stroke="rgba(241,238,228,0.18)" />
+          <circle cx="24" cy="12" r="5" fill="#f1eee4" />
+          <circle cx="26" cy="11" r="4" fill="#121721" />
+          <path d="M7 28L15 14L22 28" stroke="#b9a0ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M17 28L23.5 17.5L29 28" stroke="#ff6b3d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <span>Sanjivanee Todakar</span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#missions" data-nav="missions">Missions</a></li>
+          <li><a href="#forms" data-nav="forms">Forms</a></li>
+          <li><a href="#path" data-nav="path">Path</a></li>
+          <li><a href="#about" data-nav="about">About</a></li>
+          <li><a href="#contact" data-nav="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn-secondary btn-sm nav-cta" href="https://github.com/SANJIVANEE2903" target="_blank" rel="noopener noreferrer">
+        GitHub
+      </a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+        aria-label="Open navigation menu"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <a href="#missions">Missions</a>
+      <a href="#forms">Forms</a>
+      <a href="#path">Path</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="https://github.com/SANJIVANEE2903" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =======================================================================
+         1. HERO
+         ======================================================================= -->
+    <section class="hero" id="hero" aria-labelledby="hero-heading">
+      <!-- Original Night Forest SVG Artwork (Mountains, Pines, Moon Halo) -->
+      <div class="hero-forest-bg" aria-hidden="true">
+        <svg class="hero-forest-svg" viewBox="0 0 1440 520" preserveAspectRatio="xMidYMax slice" fill="none">
+          <defs>
+            <radialGradient id="moonGlow" cx="0.8" cy="0.22" r="0.35">
+              <stop offset="0%" stop-color="#f1eee4" stop-opacity="0.22" />
+              <stop offset="45%" stop-color="#b9a0ff" stop-opacity="0.08" />
+              <stop offset="100%" stop-color="#0b0e13" stop-opacity="0" />
+            </radialGradient>
+            <linearGradient id="ridgeFar" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#171f2e" />
+              <stop offset="100%" stop-color="#0b0e13" />
+            </linearGradient>
+          </defs>
+          <rect width="1440" height="520" fill="url(#moonGlow)" />
+          <!-- Crescent moon -->
+          <circle cx="1152" cy="112" r="34" fill="#f1eee4" fill-opacity="0.88" />
+          <circle cx="1166" cy="102" r="30" fill="#0b0e13" />
+          <!-- Distant mountain ridges -->
+          <path d="M0 410 L210 295 L430 370 L690 255 L960 355 L1210 265 L1440 340 L1440 520 L0 520 Z" fill="url(#ridgeFar)" opacity="0.65" />
+          <!-- Mid-ground pine forest silhouette -->
+          <path
+            d="M0 520 L0 440 L38 380 L76 440 L110 340 L148 440 L195 390 L236 450 L282 325 L328 450 L375 395 L418 455 L465 360 L512 455 L580 415 L630 465 L695 350 L745 460 L810 400 L860 460 L925 335 L978 455 L1035 390 L1085 450 L1145 315 L1200 445 L1260 385 L1315 445 L1375 350 L1440 435 L1440 520 Z"
+            fill="#10151f"
+          />
+          <!-- Foreground horizon mist line -->
+          <path d="M0 518 H1440" stroke="rgba(185,160,255,0.18)" stroke-width="1" />
+        </svg>
+      </div>
+
+      <!-- Falling Petals Canvas (Paused automatically under prefers-reduced-motion) -->
+      <canvas id="petals-canvas" aria-hidden="true"></canvas>
+
+      <div class="container hero-content">
+        <div class="status-badge">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Open to opportunities · Software Engineering &amp; Applied AI</span>
+        </div>
+
+        <h1 class="hero-name" id="hero-heading">Sanjivanee Todakar</h1>
+
+        <p class="hero-positioning">
+          Full-stack developer and applied-AI builder creating reliable, user-focused products.
+        </p>
+
+        <ul class="hero-roles" aria-label="Core focus areas">
+          <li class="is-highlight">Full-stack</li>
+          <li>Applied AI</li>
+          <li>Backend systems</li>
+          <li>Data-driven products</li>
+        </ul>
+
+        <p class="hero-meta">
+          Final-year B.Tech, Artificial Intelligence &amp; Data Science (2027) · DKTE Society's Textile and Engineering Institute
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#missions">View missions</a>
+          <!-- [PLACEHOLDER: Replace href with the path or URL to your resume PDF, e.g. ./Sanjivanee_Todakar_Resume.pdf] -->
+          <a
+            class="btn btn-secondary"
+            id="resume-btn"
+            href="[PLACEHOLDER_RESUME_PDF_URL]"
+            download
+          >
+            Download resume
+          </a>
+        </div>
+        <p class="resume-notice" id="resume-notice" hidden role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- Katana Slash Divider -->
+    <div class="katana-divider" aria-hidden="true">
+      <svg viewBox="0 0 1120 28" fill="none" preserveAspectRatio="none">
+        <path d="M20 22 L480 14 L525 8 L545 16 L1100 6" stroke="url(#slashGrad1)" stroke-width="1.6" stroke-linecap="round" />
+        <polygon points="525,3 531,11 525,19 519,11" fill="#ff6b3d" opacity="0.85" />
+      </svg>
+    </div>
+
+    <!-- =======================================================================
+         2. MISSIONS (PROJECTS)
+         ======================================================================= -->
+    <section class="scroll-section" id="missions" aria-labelledby="missions-heading">
+      <div class="container">
+        <div class="scroll-frame">
+          <header class="section-header reveal">
+            <span class="mono-label">Scroll 01 // Missions</span>
+            <h2 class="section-title" id="missions-heading">Selected Engineering Case Studies</h2>
+            <p class="section-subtitle">
+              Production-oriented builds spanning forensic AI, LLM-backed learning workflows, and conversational retrieval systems.
+            </p>
+          </header>
+
+          <div class="missions-grid">
+            <!-- (a) Hero Case Study: DeepDetect / Sentinel AI -->
+            <article class="mission-card mission-card--featured reveal" aria-labelledby="mission-deepdetect">
+              <!-- Replace inner SVG with <img src="..." alt="..."> when adding a screenshot or demo GIF -->
+              <figure class="mission-media">
+                <svg class="mission-media-svg" viewBox="0 0 520 340" fill="none" role="img" aria-label="Diagram placeholder for DeepDetect forensic spectrogram and Grad-CAM attribution">
+                  <rect width="520" height="340" fill="#0d121a" />
+                  <g opacity="0.22" stroke="#9aa4b5" stroke-width="0.7">
+                    <line x1="36" y1="60" x2="484" y2="60" />
+                    <line x1="36" y1="120" x2="484" y2="120" />
+                    <line x1="36" y1="180" x2="484" y2="180" />
+                    <line x1="36" y1="240" x2="484" y2="240" />
+                  </g>
+                  <!-- Stylized Spectrogram / Grad-CAM heatmap bands -->
+                  <rect x="44" y="84" width="432" height="148" rx="8" fill="#121721" stroke="rgba(241,238,228,0.12)" />
+                  <ellipse cx="185" cy="156" rx="76" ry="38" fill="#ff6b3d" fill-opacity="0.22" />
+                  <ellipse cx="185" cy="156" rx="44" ry="20" fill="#ff6b3d" fill-opacity="0.38" />
+                  <ellipse cx="350" cy="146" rx="64" ry="32" fill="#b9a0ff" fill-opacity="0.22" />
+                  <!-- Audio Waveform -->
+                  <path
+                    d="M52 158 L76 158 L88 124 L100 190 L114 108 L128 206 L142 134 L156 184 L170 98 L184 214 L198 118 L212 192 L226 146 L242 168 L260 132 L276 182 L294 148 L312 166 L330 112 L348 202 L366 126 L384 188 L402 142 L420 172 L438 156 L468 156"
+                    stroke="#f1eee4"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <!-- Top & Bottom Metadata Pills -->
+                  <rect x="44" y="34" width="146" height="24" rx="4" fill="#181f2c" stroke="rgba(255,107,61,0.45)" />
+                  <text x="56" y="50" fill="#ff6b3d" font-family="JetBrains Mono, monospace" font-size="11">GRAD-CAM OVERLAY</text>
+                  <rect x="336" y="34" width="140" height="24" rx="4" fill="#181f2c" stroke="rgba(47,191,143,0.45)" />
+                  <text x="348" y="50" fill="#2fbf8f" font-family="JetBrains Mono, monospace" font-size="11">CNN + GENAI REPORT</text>
+                  <rect x="44" y="254" width="432" height="52" rx="6" fill="#121721" stroke="rgba(185,160,255,0.28)" />
+                  <text x="60" y="277" fill="#b9a0ff" font-family="JetBrains Mono, monospace" font-size="11">PIPELINE: AUDIO -&gt; SPECTROGRAM -&gt; CNN -&gt; GRAD-CAM -&gt; PDF CASE REPORT</text>
+                  <text x="60" y="295" fill="#9aa4b5" font-family="DM Sans, sans-serif" font-size="11">[PLACEHOLDER: Replace with DeepDetect screenshot or demo GIF]</text>
+                </svg>
+                <figcaption class="mission-media-caption">
+                  <span>Visual Slot // DeepDetect</span>
+                  <span>Screenshot / GIF ready</span>
+                </figcaption>
+              </figure>
+
+              <div class="mission-body">
+                <div class="mission-top">
+                  <span class="mission-badge">Featured Mission</span>
+                  <span class="mono-label">Forensic Audio AI</span>
+                </div>
+
+                <div>
+                  <h3 class="mission-title" id="mission-deepdetect">DeepDetect / Sentinel AI</h3>
+                  <p class="mission-summary">
+                    Forensic audio lab for detecting synthetic and AI-generated speech with visual attribution and downloadable case reports.
+                  </p>
+                </div>
+
+                <dl class="case-study-list">
+                  <div class="case-study-row">
+                    <dt>Problem</dt>
+                    <dd>
+                      Synthetic voice clips are difficult to verify by ear, and binary deepfake classifiers alone give investigators no rationale for why an audio segment was flagged.
+                    </dd>
+                  </div>
+                  <div class="case-study-row">
+                    <dt>What I built</dt>
+                    <dd>
+                      An end-to-end forensic web application running a PyTorch CNN over audio spectrograms, paired with Grad-CAM heatmaps, GenAI-written explanations, and exportable PDF case reports.
+                    </dd>
+                  </div>
+                  <div class="case-study-row">
+                    <dt>Key decisions</dt>
+                    <dd>
+                      <ul class="case-study-decisions">
+                        <li><strong>Spectrogram CNN + Grad-CAM:</strong> Represented audio as 2D time-frequency spectrograms so visual attribution highlights exact suspect frequency bands and time windows.</li>
+                        <li><strong>Explainable narrative + PDF export:</strong> Coupled model attribution with GenAI summaries and structured PDF reporting so non-technical reviewers can audit findings.</li>
+                        <li><strong>Decoupled full-stack architecture:</strong> Separated the React/TypeScript/Tailwind client from the Python inference API and Supabase persistence.</li>
+                      </ul>
+                    </dd>
+                  </div>
+                  <div class="case-study-row">
+                    <dt>Outcome</dt>
+                    <dd>
+                      <span class="placeholder-tag">[PLACEHOLDER: Add evaluation accuracy, inference latency, or demo outcome]</span>
+                    </dd>
+                  </div>
+                </dl>
+
+                <ul class="stack-list" aria-label="DeepDetect tech stack">
+                  <li class="stack-chip">Python</li>
+                  <li class="stack-chip">PyTorch</li>
+                  <li class="stack-chip">Flask / FastAPI</li>
+                  <li class="stack-chip">React</li>
+                  <li class="stack-chip">Vite</li>
+                  <li class="stack-chip">TypeScript</li>
+                  <li class="stack-chip">Tailwind</li>
+                  <li class="stack-chip">Supabase</li>
+                </ul>
+
+                <div class="mission-links">
+                  <span class="placeholder-tag">[PLACEHOLDER: Live Demo URL]</span>
+                  <span class="placeholder-tag">[PLACEHOLDER: GitHub Repo URL]</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Secondary Featured Missions (2-column grid on desktop) -->
+            <div class="missions-secondary">
+              <!-- (b) Knowledge Quest -->
+              <article class="mission-card reveal" aria-labelledby="mission-kq">
+                <figure class="mission-media">
+                  <svg class="mission-media-svg" viewBox="0 0 480 220" fill="none" role="img" aria-label="Diagram placeholder for Knowledge Quest PDF to validated JSON quiz workflow">
+                    <rect width="480" height="220" fill="#0d121a" />
+                    <rect x="28" y="34" width="120" height="64" rx="8" fill="#121721" stroke="rgba(185,160,255,0.4)" />
+                    <text x="44" y="62" fill="#f1eee4" font-family="JetBrains Mono, monospace" font-size="11">TOPIC / PDF</text>
+                    <text x="44" y="80" fill="#9aa4b5" font-family="JetBrains Mono, monospace" font-size="10">INPUT SOURCE</text>
+
+                    <path d="M148 66 H180" stroke="#ff6b3d" stroke-width="1.8" stroke-dasharray="4 3" />
+
+                    <rect x="180" y="34" width="124" height="64" rx="8" fill="#121721" stroke="rgba(255,107,61,0.45)" />
+                    <text x="194" y="62" fill="#ff6b3d" font-family="JetBrains Mono, monospace" font-size="11">GROQ LLM</text>
+                    <text x="194" y="80" fill="#9aa4b5" font-family="JetBrains Mono, monospace" font-size="10">JSON VALIDATED</text>
+
+                    <path d="M304 66 H336" stroke="#2fbf8f" stroke-width="1.8" stroke-dasharray="4 3" />
+
+                    <rect x="336" y="34" width="116" height="64" rx="8" fill="#121721" stroke="rgba(47,191,143,0.45)" />
+                    <text x="350" y="62" fill="#2fbf8f" font-family="JetBrains Mono, monospace" font-size="11">XP &amp; STREAKS</text>
+                    <text x="350" y="80" fill="#9aa4b5" font-family="JetBrains Mono, monospace" font-size="10">IDEMPOTENT API</text>
+
+                    <rect x="28" y="124" width="424" height="64" rx="8" fill="#121721" stroke="rgba(241,238,228,0.12)" />
+                    <text x="44" y="150" fill="#f1eee4" font-family="JetBrains Mono, monospace" font-size="11">FASTAPI + SQLITE // RENDER DEPLOYED</text>
+                    <text x="44" y="170" fill="#9aa4b5" font-family="DM Sans, sans-serif" font-size="11">[PLACEHOLDER: Replace with Knowledge Quest screenshot or GIF]</text>
+                  </svg>
+                  <figcaption class="mission-media-caption">
+                    <span>Visual Slot // Knowledge Quest</span>
+                    <span>Live &amp; API Docs active</span>
+                  </figcaption>
+                </figure>
+
+                <div class="mission-body">
+                  <div class="mission-top">
+                    <span class="mission-badge mission-badge--wisteria">Live Product</span>
+                    <span class="mono-label">EdTech / Applied AI</span>
+                  </div>
+
+                  <div>
+                    <h3 class="mission-title" id="mission-kq">Knowledge Quest</h3>
+                    <p class="mission-summary">
+                      AI-assisted learning platform for placement preparation that turns topics or uploaded PDFs into structured practice quizzes with progression tracking.
+                    </p>
+                  </div>
+
+                  <dl class="case-study-list">
+                    <div class="case-study-row">
+                      <dt>Problem</dt>
+                      <dd>
+                        Placement prep relies on scattered notes and static question banks, making active recall from personal study PDFs slow to set up.
+                      </dd>
+                    </div>
+                    <div class="case-study-row">
+                      <dt>What I built</dt>
+                      <dd>
+                        A full-stack quiz platform generating questions from a topic or uploaded PDF via Groq LLM, backed by XP, levels, streaks, and achievements.
+                      </dd>
+                    </div>
+                    <div class="case-study-row">
+                      <dt>Key decisions</dt>
+                      <dd>
+                        <ul class="case-study-decisions">
+                          <li><strong>Strict JSON output validation:</strong> Enforced schema validation on LLM responses before rendering to prevent malformed quiz payloads.</li>
+                          <li><strong>Idempotent quiz submission:</strong> Designed submission endpoints so retries or double clicks cannot duplicate XP or corrupt streak state in SQLite.</li>
+                        </ul>
+                      </dd>
+                    </div>
+                    <div class="case-study-row">
+                      <dt>Outcome</dt>
+                      <dd>
+                        Deployed live frontend and FastAPI OpenAPI backend on Render. <span class="placeholder-tag">[PLACEHOLDER: Add usage or response-time notes if available]</span>
+                      </dd>
+                    </div>
+                  </dl>
+
+                  <ul class="stack-list" aria-label="Knowledge Quest tech stack">
+                    <li class="stack-chip">React</li>
+                    <li class="stack-chip">Vite</li>
+                    <li class="stack-chip">FastAPI</li>
+                    <li class="stack-chip">Python</li>
+                    <li class="stack-chip">SQLite</li>
+                    <li class="stack-chip">Groq LLM</li>
+                  </ul>
+
+                  <div class="mission-links">
+                    <a class="btn btn-primary btn-sm" href="https://knowledge-quest-frontend.onrender.com/" target="_blank" rel="noopener noreferrer">
+                      Live App ↗
+                    </a>
+                    <a class="btn btn-secondary btn-sm" href="https://knowledge-quest-backend.onrender.com/docs" target="_blank" rel="noopener noreferrer">
+                      API Docs ↗
+                    </a>
+                    <span class="placeholder-tag">[PLACEHOLDER: GitHub Repo URL]</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- (c) Generative AI Chatbot (Internship) -->
+              <article class="mission-card reveal" aria-labelledby="mission-chatbot">
+                <figure class="mission-media">
+                  <svg class="mission-media-svg" viewBox="0 0 480 220" fill="none" role="img" aria-label="Diagram placeholder for Generative AI RAG Chatbot architecture">
+                    <rect width="480" height="220" fill="#0d121a" />
+                    <rect x="30" y="38" width="118" height="58" rx="8" fill="#121721" stroke="rgba(241,238,228,0.18)" />
+                    <text x="46" y="64" fill="#f1eee4" font-family="JetBrains Mono, monospace" font-size="11">USER QUERY</text>
+                    <text x="46" y="81" fill="#9aa4b5" font-family="JetBrains Mono, monospace" font-size="10">REST API</text>
+
+                    <path d="M148 67 H182" stroke="#b9a0ff" stroke-width="1.8" />
+
+                    <rect x="182" y="38" width="122" height="58" rx="8" fill="#121721" stroke="rgba(185,160,255,0.45)" />
+                    <text x="196" y="64" fill="#b9a0ff" font-family="JetBrains Mono, monospace" font-size="11">RAG RETRIEVAL</text>
+                    <text x="196" y="81" fill="#9aa4b5" font-family="JetBrains Mono, monospace" font-size="10">PYTHON PIPELINE</text>
+
+                    <path d="M304 67 H338" stroke="#ff6b3d" stroke-width="1.8" />
+
+                    <rect x="338" y="38" width="112" height="58" rx="8" fill="#121721" stroke="rgba(255,107,61,0.45)" />
+                    <text x="352" y="64" fill="#ff6b3d" font-family="JetBrains Mono, monospace" font-size="11">FIREBASE</text>
+                    <text x="352" y="81" fill="#9aa4b5" font-family="JetBrains Mono, monospace" font-size="10">STATE &amp; LOGS</text>
+
+                    <rect x="30" y="124" width="420" height="64" rx="8" fill="#121721" stroke="rgba(241,238,228,0.12)" />
+                    <text x="46" y="150" fill="#2fbf8f" font-family="JetBrains Mono, monospace" font-size="11">SUNBEAM INFOTECH // INTERNSHIP BUILD</text>
+                    <text x="46" y="170" fill="#9aa4b5" font-family="DM Sans, sans-serif" font-size="11">[PLACEHOLDER: Replace with architecture diagram or UI capture]</text>
+                  </svg>
+                  <figcaption class="mission-media-caption">
+                    <span>Visual Slot // RAG Chatbot</span>
+                    <span>Internship Project</span>
+                  </figcaption>
+                </figure>
+
+                <div class="mission-body">
+                  <div class="mission-top">
+                    <span class="mission-badge mission-badge--wisteria">Internship</span>
+                    <span class="mono-label">Sunbeam Infotech</span>
+                  </div>
+
+                  <div>
+                    <h3 class="mission-title" id="mission-chatbot">Generative AI Chatbot</h3>
+                    <p class="mission-summary">
+                      Retrieval-Augmented Generation (RAG) and conversational AI assistant built during my internship at Sunbeam Infotech.
+                    </p>
+                  </div>
+
+                  <dl class="case-study-list">
+                    <div class="case-study-row">
+                      <dt>Problem</dt>
+                      <dd>
+                        <span class="placeholder-tag">[PLACEHOLDER: 1 sentence on the domain problem or knowledge gap addressed]</span>
+                      </dd>
+                    </div>
+                    <div class="case-study-row">
+                      <dt>What I built</dt>
+                      <dd>
+                        A conversational AI service combining RAG retrieval in Python with Firebase and REST APIs.
+                        <span class="placeholder-tag">[PLACEHOLDER: Add 1–2 lines describing the exact modules/features you built]</span>
+                      </dd>
+                    </div>
+                    <div class="case-study-row">
+                      <dt>Key decisions</dt>
+                      <dd>
+                        <ul class="case-study-decisions">
+                          <li><strong>Grounded RAG responses:</strong> Paired retrieval context with conversational prompts so answers stay anchored to source documents.</li>
+                          <li><strong>REST + Firebase integration:</strong> <span class="placeholder-tag">[PLACEHOLDER: Note how Firebase was used — e.g., chat history, auth, or document storage]</span></li>
+                        </ul>
+                      </dd>
+                    </div>
+                    <div class="case-study-row">
+                      <dt>Outcome</dt>
+                      <dd>
+                        <span class="placeholder-tag">[PLACEHOLDER: Internship outcome or mentor feedback / demo status]</span>
+                      </dd>
+                    </div>
+                  </dl>
+
+                  <ul class="stack-list" aria-label="Generative AI Chatbot tech stack">
+                    <li class="stack-chip">Python</li>
+                    <li class="stack-chip">RAG</li>
+                    <li class="stack-chip">Firebase</li>
+                    <li class="stack-chip">REST APIs</li>
+                    <li class="stack-chip">Conversational AI</li>
+                  </ul>
+
+                  <div class="mission-links">
+                    <span class="placeholder-tag">[PLACEHOLDER: Repo / Case Summary Link if public]</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Compact "More builds" row -->
+          <div class="more-builds-wrap reveal">
+            <h3 class="more-builds-heading">More Builds</h3>
+            <div class="more-builds-grid">
+              <article class="compact-card" aria-labelledby="build-qoms">
+                <div class="compact-thumb" aria-hidden="true">
+                  <svg viewBox="0 0 84 84" fill="none">
+                    <rect width="84" height="84" fill="#0d121a" />
+                    <rect x="14" y="16" width="56" height="14" rx="3" fill="#181f2c" stroke="#2fbf8f" stroke-opacity="0.55" />
+                    <rect x="14" y="36" width="56" height="12" rx="3" fill="#121721" stroke="rgba(241,238,228,0.18)" />
+                    <rect x="14" y="54" width="38" height="12" rx="3" fill="#121721" stroke="#ff6b3d" stroke-opacity="0.55" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 id="build-qoms">Quotation Order Management System</h4>
+                  <p>
+                    Business workflow application for managing quotations and orders.
+                    <span class="placeholder-tag">[PLACEHOLDER: 1-line summary]</span>
+                  </p>
+                  <ul class="stack-list" aria-label="Quotation Order Management System stack">
+                    <li class="stack-chip">React</li>
+                    <li class="stack-chip">Spring Boot</li>
+                    <li class="stack-chip">MySQL</li>
+                  </ul>
+                  <div class="mission-links">
+                    <span class="placeholder-tag">[PLACEHOLDER: GitHub URL]</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="compact-card" aria-labelledby="build-aangan">
+                <div class="compact-thumb" aria-hidden="true">
+                  <svg viewBox="0 0 84 84" fill="none">
+                    <rect width="84" height="84" fill="#0d121a" />
+                    <circle cx="42" cy="36" r="16" stroke="#ff6b3d" stroke-opacity="0.7" stroke-width="1.5" />
+                    <path d="M24 62 Q42 50 60 62" stroke="#b9a0ff" stroke-width="1.5" stroke-linecap="round" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 id="build-aangan">AANGAN</h4>
+                  <p>
+                    Premium Maharashtrian restaurant website with interactive motion and a FastAPI backend.
+                    <span class="placeholder-tag">[PLACEHOLDER: 1-line feature detail]</span>
+                  </p>
+                  <ul class="stack-list" aria-label="AANGAN stack">
+                    <li class="stack-chip">React</li>
+                    <li class="stack-chip">Vite</li>
+                    <li class="stack-chip">Tailwind</li>
+                    <li class="stack-chip">Motion</li>
+                    <li class="stack-chip">FastAPI</li>
+                  </ul>
+                  <div class="mission-links">
+                    <span class="placeholder-tag">[PLACEHOLDER: Live / GitHub URL]</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Katana Slash Divider -->
+    <div class="katana-divider" aria-hidden="true">
+      <svg viewBox="0 0 1120 28" fill="none" preserveAspectRatio="none">
+        <path d="M20 8 L580 18 L600 10 L620 18 L1100 22" stroke="url(#slashGrad1)" stroke-width="1.5" stroke-linecap="round" />
+        <polygon points="600,4 606,12 600,20 594,12" fill="#b9a0ff" opacity="0.85" />
+      </svg>
+    </div>
+
+    <!-- =======================================================================
+         3. FORMS (SKILLS)
+         ======================================================================= -->
+    <section class="scroll-section" id="forms" aria-labelledby="forms-heading">
+      <div class="container">
+        <div class="scroll-frame">
+          <header class="section-header reveal">
+            <span class="mono-label">Scroll 02 // Forms</span>
+            <h2 class="section-title" id="forms-heading">Technical Stack</h2>
+            <p class="section-subtitle">
+              Tools, languages, and frameworks I build with and can defend end-to-end in technical interviews.
+            </p>
+          </header>
+
+          <div class="forms-grid">
+            <article class="form-group reveal">
+              <h3>Frontend <span class="form-group-code">01</span></h3>
+              <ul class="skill-chips">
+                <li class="skill-chip">React</li>
+                <li class="skill-chip">TypeScript</li>
+                <li class="skill-chip">JavaScript</li>
+                <li class="skill-chip">Vite</li>
+                <li class="skill-chip">Tailwind CSS</li>
+                <li class="skill-chip">Motion</li>
+                <li class="skill-chip">HTML5 &amp; CSS3</li>
+              </ul>
+            </article>
+
+            <article class="form-group reveal">
+              <h3>Backend <span class="form-group-code">02</span></h3>
+              <ul class="skill-chips">
+                <li class="skill-chip">Python</li>
+                <li class="skill-chip">Java</li>
+                <li class="skill-chip">FastAPI</li>
+                <li class="skill-chip">Flask</li>
+                <li class="skill-chip">Spring Boot</li>
+                <li class="skill-chip">REST APIs</li>
+              </ul>
+            </article>
+
+            <article class="form-group reveal">
+              <h3>AI / Data <span class="form-group-code">03</span></h3>
+              <ul class="skill-chips">
+                <li class="skill-chip">PyTorch</li>
+                <li class="skill-chip">CNNs &amp; Spectrograms</li>
+                <li class="skill-chip">Grad-CAM</li>
+                <li class="skill-chip">RAG Pipelines</li>
+                <li class="skill-chip">LLM Integration (Groq)</li>
+                <li class="skill-chip">JSON Output Validation</li>
+              </ul>
+            </article>
+
+            <article class="form-group reveal">
+              <h3>Databases <span class="form-group-code">04</span></h3>
+              <ul class="skill-chips">
+                <li class="skill-chip">MySQL</li>
+                <li class="skill-chip">SQLite</li>
+                <li class="skill-chip">Supabase</li>
+                <li class="skill-chip">Firebase</li>
+              </ul>
+            </article>
+
+            <article class="form-group reveal">
+              <h3>Tools <span class="form-group-code">05</span></h3>
+              <ul class="skill-chips">
+                <li class="skill-chip">Git</li>
+                <li class="skill-chip">GitHub</li>
+                <li class="skill-chip">OpenAPI / Swagger Docs</li>
+                <li class="skill-chip">Render Deployment</li>
+                <li class="skill-chip">PDF Case Reporting</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="strengthening-bar reveal">
+            <strong>Currently Strengthening:</strong>
+            <span>Java · Python · System Design · Databases · Generative AI Integration</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Katana Slash Divider -->
+    <div class="katana-divider" aria-hidden="true">
+      <svg viewBox="0 0 1120 28" fill="none" preserveAspectRatio="none">
+        <path d="M20 20 L360 14 L380 8 L400 16 L1100 8" stroke="url(#slashGrad1)" stroke-width="1.5" stroke-linecap="round" />
+        <polygon points="380,3 386,11 380,19 374,11" fill="#2fbf8f" opacity="0.85" />
+      </svg>
+    </div>
+
+    <!-- =======================================================================
+         4. PATH (EXPERIENCE & EDUCATION)
+         ======================================================================= -->
+    <section class="scroll-section" id="path" aria-labelledby="path-heading">
+      <div class="container">
+        <div class="scroll-frame">
+          <header class="section-header reveal">
+            <span class="mono-label">Scroll 03 // Path</span>
+            <h2 class="section-title" id="path-heading">Experience &amp; Education</h2>
+            <p class="section-subtitle">
+              Academic grounding, applied industry internship work, and student leadership.
+            </p>
+          </header>
+
+          <ol class="timeline">
+            <li class="timeline-item reveal">
+              <div class="timeline-meta">
+                <span class="timeline-kind">Experience // Internship</span>
+                <span class="timeline-date"><span class="placeholder-tag">[PLACEHOLDER: Month YYYY – Month YYYY]</span></span>
+              </div>
+              <h3 class="timeline-title">Generative AI Intern</h3>
+              <p class="timeline-org">Sunbeam Infotech</p>
+              <p class="timeline-desc">
+                Built a RAG and conversational AI chatbot using Python, Firebase, and REST APIs.
+                <span class="placeholder-tag">[PLACEHOLDER: Add 1 concise bullet on your responsibility or deliverable]</span>
+              </p>
+            </li>
+
+            <li class="timeline-item reveal">
+              <div class="timeline-meta">
+                <span class="timeline-kind">Leadership // Student Organization</span>
+                <span class="timeline-date"><span class="placeholder-tag">[PLACEHOLDER: Term / Year]</span></span>
+              </div>
+              <h3 class="timeline-title">Data Manager</h3>
+              <p class="timeline-org">Data Science Student Association</p>
+              <p class="timeline-desc">
+                Managed structured data and operational records for the student association.
+                <span class="placeholder-tag">[PLACEHOLDER: Add 1 specific responsibility, e.g., datasets, events, or member analytics]</span>
+              </p>
+            </li>
+
+            <li class="timeline-item timeline-item--edu reveal">
+              <div class="timeline-meta">
+                <span class="timeline-kind">Education // Undergraduate</span>
+                <span class="timeline-date">2023 – 2027 (Expected)</span>
+              </div>
+              <h3 class="timeline-title">B.Tech in Artificial Intelligence &amp; Data Science</h3>
+              <p class="timeline-org">DKTE Society's Textile and Engineering Institute</p>
+              <p class="timeline-desc">
+                Final-year undergraduate focusing on software engineering, databases, and applied machine learning.
+                <span class="placeholder-tag">[PLACEHOLDER: CGPA if sharing, or relevant coursework]</span>
+              </p>
+            </li>
+
+            <li class="timeline-item timeline-item--learn reveal">
+              <div class="timeline-meta">
+                <span class="timeline-kind">Training &amp; Programs</span>
+                <span class="timeline-date"><span class="placeholder-tag">[PLACEHOLDER: Year(s)]</span></span>
+              </div>
+              <h3 class="timeline-title">Wadhwani JobReady, Microsoft Learn &amp; AI/ML Learning Programs</h3>
+              <p class="timeline-org">Structured Career &amp; Technical Readiness</p>
+              <p class="timeline-desc">
+                Completed industry-readiness and AI/ML learning tracks across Wadhwani JobReady, Microsoft Learn, and applied AI/ML programs.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Katana Slash Divider -->
+    <div class="katana-divider" aria-hidden="true">
+      <svg viewBox="0 0 1120 28" fill="none" preserveAspectRatio="none">
+        <path d="M20 10 L720 18 L740 10 L760 18 L1100 18" stroke="url(#slashGrad1)" stroke-width="1.5" stroke-linecap="round" />
+        <polygon points="740,4 746,12 740,20 734,12" fill="#ff6b3d" opacity="0.85" />
+      </svg>
+    </div>
+
+    <!-- =======================================================================
+         5. ABOUT
+         ======================================================================= -->
+    <section class="scroll-section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="scroll-frame">
+          <header class="section-header reveal">
+            <span class="mono-label">Scroll 04 // About</span>
+            <h2 class="section-title" id="about-heading">How I Work</h2>
+          </header>
+
+          <div class="about-grid">
+            <div class="about-copy reveal">
+              <p>
+                I start by narrowing down the actual problem before writing code, whether that means verifying why an AI output cannot be trusted in isolation or ensuring a quiz API stays consistent under retries.
+              </p>
+              <p>
+                From there, I focus on building maintainable full-stack and backend systems with clear boundaries—structured APIs, validated data schemas, and interfaces that explain system state plainly to the user.
+              </p>
+              <p class="about-muted">
+                As I test assumptions against real inputs, I refine performance, edge-case handling, and clarity iteratively. Right now, I am deepening my foundations in Java, Python, system design, databases, and generative AI integration ahead of graduating in 2027.
+              </p>
+            </div>
+
+            <!-- Photo Placeholder: Replace inner SVG with your portrait <img> -->
+            <figure class="portrait-frame reveal">
+              <div class="portrait-inner">
+                <svg viewBox="0 0 280 350" fill="none" role="img" aria-label="Portrait placeholder for Sanjivanee Todakar">
+                  <rect width="280" height="350" fill="#0d121a" />
+                  <circle cx="140" cy="126" r="46" stroke="#b9a0ff" stroke-opacity="0.45" stroke-width="1.5" />
+                  <path d="M72 288 C72 224 208 224 208 288" stroke="#ff6b3d" stroke-opacity="0.55" stroke-width="1.5" />
+                  <circle cx="218" cy="64" r="18" fill="#f1eee4" fill-opacity="0.12" />
+                  <text x="140" y="322" text-anchor="middle" fill="#9aa4b5" font-family="JetBrains Mono, monospace" font-size="11">
+                    [PLACEHOLDER: PHOTO]
+                  </text>
+                </svg>
+              </div>
+              <figcaption class="portrait-caption">
+                Sanjivanee Todakar · B.Tech AI &amp; DS (2027)
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Katana Slash Divider -->
+    <div class="katana-divider" aria-hidden="true">
+      <svg viewBox="0 0 1120 28" fill="none" preserveAspectRatio="none">
+        <path d="M20 18 L540 12 L560 6 L580 14 L1100 10" stroke="url(#slashGrad1)" stroke-width="1.5" stroke-linecap="round" />
+        <polygon points="560,2 566,10 560,18 554,10" fill="#b9a0ff" opacity="0.85" />
+      </svg>
+    </div>
+
+    <!-- =======================================================================
+         6. CONTACT
+         ======================================================================= -->
+    <section class="scroll-section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="scroll-frame">
+          <header class="section-header reveal">
+            <span class="mono-label">Scroll 05 // Contact</span>
+            <h2 class="section-title" id="contact-heading">Get in Touch</h2>
+          </header>
+
+          <div class="contact-grid">
+            <div class="reveal">
+              <p class="contact-lead">
+                Looking for software engineering internships and entry-level opportunities across full-stack, backend, and applied-AI teams.
+              </p>
+
+              <ul class="contact-list">
+                <li class="contact-item">
+                  <div>
+                    <span class="contact-item-label">Email</span>
+                    <a class="contact-item-link" href="mailto:sanjivanee244@gmail.com">sanjivanee244@gmail.com</a>
+                  </div>
+                  <button type="button" class="btn btn-secondary btn-sm" id="copy-email-btn" data-email="sanjivanee244@gmail.com">
+                    Copy email
+                  </button>
+                </li>
+
+                <li class="contact-item">
+                  <div>
+                    <span class="contact-item-label">LinkedIn</span>
+                    <a
+                      class="contact-item-link"
+                      href="https://www.linkedin.com/in/sanjivanee-todakar-362823293/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      linkedin.com/in/sanjivanee-todakar-362823293
+                    </a>
+                  </div>
+                  <a
+                    class="btn btn-secondary btn-sm"
+                    href="https://www.linkedin.com/in/sanjivanee-todakar-362823293/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Connect ↗
+                  </a>
+                </li>
+
+                <li class="contact-item">
+                  <div>
+                    <span class="contact-item-label">GitHub</span>
+                    <a
+                      class="contact-item-link"
+                      href="https://github.com/SANJIVANEE2903"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      github.com/SANJIVANEE2903
+                    </a>
+                  </div>
+                  <a
+                    class="btn btn-secondary btn-sm"
+                    href="https://github.com/SANJIVANEE2903"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Profile ↗
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Optional Formspree Contact Form -->
+            <!-- [PLACEHOLDER: Replace [PLACEHOLDER_FORMSPREE_ID] with your Formspree form ID from https://formspree.io] -->
+            <form
+              class="contact-form reveal"
+              id="contact-form"
+              action="https://formspree.io/f/[PLACEHOLDER_FORMSPREE_ID]"
+              method="POST"
+            >
+              <input type="text" name="_gotcha" class="sr-only" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+              <div class="field">
+                <label for="contact-name">Your Name</label>
+                <input id="contact-name" name="name" type="text" required autocomplete="name" placeholder="Recruiter or Engineer name" />
+              </div>
+
+              <div class="field">
+                <label for="contact-email">Your Email</label>
+                <input id="contact-email" name="email" type="email" required autocomplete="email" placeholder="you@company.com" />
+              </div>
+
+              <div class="field">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" name="message" required placeholder="Role details, project inquiry, or interview scheduling..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary">Send Message</button>
+              <p class="form-note" id="form-status" role="status" aria-live="polite">
+                Optional form via Formspree — or reach me directly at sanjivanee244@gmail.com.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Sanjivanee Todakar · B.Tech AI &amp; Data Science (2027)</span>
+      <span>Built with semantic HTML, CSS &amp; vanilla JS · Night Forest Edition</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      "use strict";
+
+      const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+      /* =====================================================================
+         1. MOBILE NAVIGATION DRAWER
+         ===================================================================== */
+      const menuToggle = document.getElementById("menu-toggle");
+      const mobileDrawer = document.getElementById("mobile-drawer");
+
+      function setDrawerOpen(open) {
+        if (!menuToggle || !mobileDrawer) return;
+        menuToggle.setAttribute("aria-expanded", String(open));
+        menuToggle.setAttribute("aria-label", open ? "Close navigation menu" : "Open navigation menu");
+        mobileDrawer.hidden = !open;
+      }
+
+      if (menuToggle && mobileDrawer) {
+        menuToggle.addEventListener("click", function () {
+          const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+          setDrawerOpen(!isOpen);
+        });
+
+        mobileDrawer.querySelectorAll("a").forEach(function (link) {
+          link.addEventListener("click", function () {
+            setDrawerOpen(false);
+          });
+        });
+
+        document.addEventListener("keydown", function (event) {
+          if (event.key === "Escape" && !mobileDrawer.hidden) {
+            setDrawerOpen(false);
+            menuToggle.focus();
+          }
+        });
+      }
+
+      /* =====================================================================
+         2. SIGNATURE EFFECT: MISSION PROGRESS LINE & ACTIVE SECTION SYNC
+         ===================================================================== */
+      const progressTop = document.getElementById("progress-top");
+      const railTrack = document.getElementById("rail-track");
+      const navLinks = Array.from(document.querySelectorAll("[data-nav]"));
+      const railDots = Array.from(document.querySelectorAll("[data-rail]"));
+      const sections = Array.from(document.querySelectorAll("main section[id]"));
+
+      let scrollTicking = false;
+
+      function updateScrollProgress() {
+        scrollTicking = false;
+        const doc = document.documentElement;
+        const maxScroll = doc.scrollHeight - window.innerHeight;
+        const ratio = maxScroll > 0 ? Math.min(1, Math.max(0, window.scrollY / maxScroll)) : 0;
+        const pct = (ratio * 100).toFixed(2) + "%";
+
+        if (progressTop) {
+          progressTop.style.width = pct;
+        }
+        if (railTrack) {
+          railTrack.style.height = "calc(" + ratio.toFixed(4) + " * (100% - 32px))";
+        }
+
+        // Determine current active section
+        const markerY = window.scrollY + window.innerHeight * 0.32;
+        let currentId = sections.length ? sections[0].id : "hero";
+        for (let i = 0; i < sections.length; i++) {
+          if (sections[i].offsetTop <= markerY) {
+            currentId = sections[i].id;
+          }
+        }
+
+        navLinks.forEach(function (link) {
+          if (link.getAttribute("data-nav") === currentId) {
+            link.setAttribute("aria-current", "true");
+          } else {
+            link.removeAttribute("aria-current");
+          }
+        });
+
+        railDots.forEach(function (dot) {
+          dot.classList.toggle("is-active", dot.getAttribute("data-rail") === currentId);
+        });
+      }
+
+      window.addEventListener(
+        "scroll",
+        function () {
+          if (!scrollTicking) {
+            scrollTicking = true;
+            window.requestAnimationFrame(updateScrollProgress);
+          }
+        },
+        { passive: true }
+      );
+      window.addEventListener("resize", updateScrollProgress, { passive: true });
+      updateScrollProgress();
+
+      /* =====================================================================
+         3. SUBTLE SCROLL REVEALS
+         ===================================================================== */
+      const revealEls = Array.from(document.querySelectorAll(".reveal"));
+      if (prefersReducedMotion.matches || !("IntersectionObserver" in window)) {
+        revealEls.forEach(function (el) {
+          el.classList.add("is-visible");
+        });
+      } else {
+        const revealObserver = new IntersectionObserver(
+          function (entries, observer) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.1, rootMargin: "0px 0px -30px 0px" }
+        );
+
+        revealEls.forEach(function (el) {
+          revealObserver.observe(el);
+        });
+      }
+
+      /* =====================================================================
+         4. HERO NIGHT-FOREST FALLING PETALS CANVAS
+         ===================================================================== */
+      const canvas = document.getElementById("petals-canvas");
+      const heroSection = document.getElementById("hero");
+
+      if (canvas && canvas.getContext && heroSection) {
+        const ctx = canvas.getContext("2d");
+        const palette = [
+          "rgba(241, 238, 228, 0.28)",
+          "rgba(185, 160, 255, 0.30)",
+          "rgba(255, 107, 61, 0.24)"
+        ];
+
+        let width = 0;
+        let height = 0;
+        let petals = [];
+        let animId = null;
+
+        function createPetal(randomY) {
+          return {
+            x: Math.random() * width,
+            y: randomY ? Math.random() * height : -16,
+            size: 3.5 + Math.random() * 4.5,
+            speedY: 0.35 + Math.random() * 0.55,
+            speedX: -0.25 + Math.random() * 0.45,
+            swayAmp: 0.3 + Math.random() * 0.55,
+            swayPhase: Math.random() * Math.PI * 2,
+            angle: Math.random() * Math.PI * 2,
+            spin: (Math.random() - 0.5) * 0.015,
+            color: palette[Math.floor(Math.random() * palette.length)]
+          };
+        }
+
+        function resizeCanvas() {
+          const rect = heroSection.getBoundingClientRect();
+          const dpr = Math.min(window.devicePixelRatio || 1, 2);
+          width = Math.max(1, rect.width);
+          height = Math.max(1, rect.height);
+          canvas.width = Math.floor(width * dpr);
+          canvas.height = Math.floor(height * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+          const targetCount = width < 640 ? 14 : 24;
+          if (petals.length !== targetCount) {
+            petals = [];
+            for (let i = 0; i < targetCount; i++) {
+              petals.push(createPetal(true));
+            }
+          }
+        }
+
+        function drawFrame(advance) {
+          ctx.clearRect(0, 0, width, height);
+          for (let i = 0; i < petals.length; i++) {
+            const p = petals[i];
+            if (advance) {
+              p.swayPhase += 0.015;
+              p.x += p.speedX + Math.sin(p.swayPhase) * p.swayAmp;
+              p.y += p.speedY;
+              p.angle += p.spin;
+
+              if (p.y > height + 20 || p.x < -24 || p.x > width + 24) {
+                petals[i] = createPetal(false);
+              }
+            }
+
+            ctx.save();
+            ctx.translate(p.x, p.y);
+            ctx.rotate(p.angle);
+            ctx.fillStyle = p.color;
+            ctx.beginPath();
+            ctx.moveTo(0, -p.size);
+            ctx.quadraticCurveTo(p.size * 0.9, -p.size * 0.1, 0, p.size);
+            ctx.quadraticCurveTo(-p.size * 0.9, -p.size * 0.1, 0, -p.size);
+            ctx.fill();
+            ctx.restore();
+          }
+        }
+
+        function loop() {
+          if (prefersReducedMotion.matches || document.hidden) {
+            animId = null;
+            return;
+          }
+          drawFrame(true);
+          animId = window.requestAnimationFrame(loop);
+        }
+
+        function syncPetalMotion() {
+          resizeCanvas();
+          if (prefersReducedMotion.matches) {
+            if (animId) {
+              window.cancelAnimationFrame(animId);
+              animId = null;
+            }
+            drawFrame(false);
+          } else if (!animId && !document.hidden) {
+            animId = window.requestAnimationFrame(loop);
+          }
+        }
+
+        window.addEventListener("resize", resizeCanvas, { passive: true });
+        document.addEventListener("visibilitychange", function () {
+          if (document.hidden && animId) {
+            window.cancelAnimationFrame(animId);
+            animId = null;
+          } else if (!document.hidden) {
+            syncPetalMotion();
+          }
+        });
+
+        if (typeof prefersReducedMotion.addEventListener === "function") {
+          prefersReducedMotion.addEventListener("change", syncPetalMotion);
+        }
+
+        syncPetalMotion();
+      }
+
+      /* =====================================================================
+         5. RESUME PLACEHOLDER GUARD, COPY EMAIL & CONTACT FORM FEEDBACK
+         ===================================================================== */
+      const resumeBtn = document.getElementById("resume-btn");
+      const resumeNotice = document.getElementById("resume-notice");
+
+      if (resumeBtn && resumeNotice) {
+        resumeBtn.addEventListener("click", function (event) {
+          const href = resumeBtn.getAttribute("href") || "";
+          if (href.indexOf("PLACEHOLDER") !== -1) {
+            event.preventDefault();
+            resumeNotice.hidden = false;
+            resumeNotice.textContent = "Resume PDF link is marked as a placeholder — add your PDF file path in #resume-btn.";
+          }
+        });
+      }
+
+      const copyEmailBtn = document.getElementById("copy-email-btn");
+      if (copyEmailBtn) {
+        copyEmailBtn.addEventListener("click", function () {
+          const email = copyEmailBtn.getAttribute("data-email") || "";
+          if (!email) return;
+
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(email).then(function () {
+              copyEmailBtn.textContent = "Copied!";
+              window.setTimeout(function () {
+                copyEmailBtn.textContent = "Copy email";
+              }, 2200);
+            });
+          } else {
+            window.location.href = "mailto:" + email;
+          }
+        });
+      }
+
+      const contactForm = document.getElementById("contact-form");
+      const formStatus = document.getElementById("form-status");
+      if (contactForm && formStatus) {
+        contactForm.addEventListener("submit", function (event) {
+          const action = contactForm.getAttribute("action") || "";
+          if (action.indexOf("PLACEHOLDER") !== -1) {
+            event.preventDefault();
+            formStatus.textContent =
+              "Formspree ID is not configured yet. Please email sanjivanee244@gmail.com directly or replace [PLACEHOLDER_FORMSPREE_ID].";
+            formStatus.style.color = "var(--ember)";
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
